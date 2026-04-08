@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+body {
+  font-family: "GeistMono", monospace;
+}
+
+.debug {
+  border: 2px solid red;
+}
